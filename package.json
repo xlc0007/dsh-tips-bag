@@ -1,0 +1,48 @@
+{
+  "name": "dsh-tips-bag",
+  "version": "1.0.0",
+  "description": "A local prompt library for DSH: named prompts stored as plain JSON in a folder you choose.",
+  "type": "module",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/xlc0007/dsh-tips-bag.git"
+  },
+  "homepage": "https://github.com/xlc0007/dsh-tips-bag#readme",
+  "bugs": {
+    "url": "https://github.com/xlc0007/dsh-tips-bag/issues"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "prompt-library",
+    "prompts"
+  ],
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale",
+    "icon.svg",
+    "assets/icon-512.png",
+    "screenshots.json",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true
+    }
+  }
+}

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" fill="none" role="img" aria-labelledby="tips-bag-icon-title">
+  <title id="tips-bag-icon-title">Tips bag</title>
+  <rect x="7.5" y="6.5" width="21" height="24" rx="3.4" stroke="currentColor" stroke-width="2"/>
+  <path d="M13 13.5h10M13 18h7" stroke="currentColor" stroke-width="2" stroke-linecap="round" opacity="0.9"/>
+  <path d="M20.5 6.5h6V16l-3-2.2L20.5 16z" fill="#4C7DF0"/>
+</svg>
