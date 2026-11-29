@@ -17,9 +17,39 @@ A local prompt library for DSH. Click the sidebar icon, see only names, click on
 
 ## 安装 / Install
 
-通过 DSH 插件市场安装，或把本仓库作为 DSH 插件添加。
+### 方法一：命令行从 GitHub 安装 / CLI from GitHub
 
-Install it from the DSH plugin market, or add this repository as a DSH plugin.
+需要本机有 Git 和网络。在终端运行：
+
+```sh
+dsh plugin add xlc0007/dsh-tips-bag
+```
+
+如果上面的简写不被识别，改用仓库地址：
+
+```sh
+dsh plugin add https://github.com/xlc0007/dsh-tips-bag
+```
+
+也可以直接用发布包：
+
+```sh
+dsh plugin add https://github.com/xlc0007/dsh-tips-bag/releases/download/v1.0.0/dsh-tips-bag-1.0.0.tgz
+```
+
+Requires Git and network access. Run one of the commands above in a terminal.
+
+### 方法二：在 DSH 界面里安装 / From the DSH UI
+
+下载 [v1.0.0 的 tgz](https://github.com/xlc0007/dsh-tips-bag/releases/download/v1.0.0/dsh-tips-bag-1.0.0.tgz) 并解压，打开 **插件 → 添加插件**，选择解压出来的 `package` 目录。本插件没有构建步骤，选完即可用。
+
+Download the tgz, unpack it, open **Plugins → Add plugin** and pick the unpacked `package` folder. No build step is needed.
+
+### 方法三：从插件市场安装 / From the plugin market
+
+市场收录后，可在 DSH 插件市场搜索 “Tips bag” 一键安装。
+
+Once listed, install it from the DSH plugin market by searching for “Tips bag”.
 
 首次打开会显示一个“选择存放位置”的页面：填一个绝对路径，或直接用默认位置 `~/DSH/tips-bag`。
 
